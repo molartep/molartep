@@ -1,4 +1,4 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./dark_mode.svg?v=2c471815b3226c96">
-  <img alt="Martin Olarte — an ASCII portrait from my headshot, with my AI, data and automation projects and public GitHub stats" src="./light_mode.svg?v=cd8f0058f0a59065" width="1100">
+  <source media="(prefers-color-scheme: dark)" srcset="./dark_mode.svg?v=5733eb74832b873e">
+  <img alt="Martin Olarte — an ASCII portrait from my headshot, with my AI, data and automation projects and public GitHub stats" src="./light_mode.svg?v=59f0b82e850734b1" width="1100">
 </picture>
